@@ -1,4 +1,4 @@
-# Desafio2 2 -  Trainee EngNet 
+# Desafio 2 -  Trainee EngNet 
 
 Este repositório contém a solução desenvolvida para o desafio 2 do processo seletivo de Trainees da EngNet.
 
