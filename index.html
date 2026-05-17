@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EngNet - Soluções em Tecnologia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        // Configuração do Tailwind para aceitar Dark Mode baseado em classe no HTML
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+    <style>
+        body { font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; }
+        section { scroll-margin-top: 80px; }
+    </style>
+</head>
+<body class="bg-white text-gray-900 dark:bg-zinc-950 dark:text-gray-100 antialiased transition-colors duration-300">
+
+    <header class="bg-black text-white fixed w-full top-0 left-0 z-50 shadow-lg border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-2xl font-extrabold tracking-tighter text-[#FF7A00]">EngNet</div>
+            
+            <nav class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest items-center">
+                <a href="#hero" class="hover:text-[#FF7A00] transition duration-300">Home</a>
+                <a href="#servicos" class="hover:text-[#FF7A00] transition duration-300">Serviços</a>
+                <a href="#sobre-nos" class="hover:text-[#FF7A00] transition duration-300">Sobre Nós</a>
+                <a href="#cases" class="hover:text-[#FF7A00] transition duration-300">Cases</a>
+                <a href="#contato" class="hover:text-[#FF7A00] transition duration-300">Contato</a>
+                
+                <button id="theme-toggle" class="ml-4 p-2 rounded-full hover:bg-zinc-800 transition text-white focus:outline-none">
+                    <svg id="theme-toggle-dark-icon" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                    <svg id="theme-toggle-light-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zm-5.05-1.414l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zm2.12-10.607a1 1 0 01-1.414 0l-.707-.707a1 1 0 011.414-1.414l.707.707a1 1 0 010 1.414zM5 11a1 1 0 100-2H4a1 1 0 100 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+                </button>
+            </nav>
+            <div></div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="bg-black text-white pt-40 pb-28 px-6">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
+                <div class="w-full md:w-1/2 space-y-8 text-center md:text-left">
+                    <h1 class="text-4xl md:text-6xl font-black text-[#FF7A00] leading-[1.1] tracking-tighter">
+                        SOLUÇÕES DE ENGENHARIA PARA SUPERAR NOVOS DESAFIOS
+                    </h1>
+                    <p class="text-gray-400 text-lg leading-relaxed max-w-lg mx-auto md:mx-0 font-medium">
+                        Transformamos ideias em aplicações reais com foco em resultados profissionais e tecnologia de ponta.
+                    </p>
+                    <div class="pt-4">
+                        <a href="#contato" class="inline-block bg-[#7B2CBF] text-white px-10 py-4 rounded-xl font-black uppercase tracking-widest text-xs hover:bg-purple-800 transition duration-300 shadow-2xl">
+                            Fale Conosco
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 flex justify-center">
+                    <img src="assets/simbolo-laranja.png" alt="Símbolo EngNet" class="w-72 md:w-[450px] h-auto">
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="py-24 px-6 max-w-6xl mx-auto text-left">
+            <div class="space-y-2 mb-16">
+                <p class="text-[#FF7A00] font-black text-[10px] tracking-[0.3em] uppercase">Conte Conosco</p>
+                <h2 class="text-3xl md:text-4xl font-black text-gray-950 dark:text-white tracking-tighter uppercase">Nossos Serviços</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div class="p-8 bg-gray-50 dark:bg-zinc-900 rounded-3xl border border-gray-100 dark:border-zinc-800 shadow-sm flex flex-col items-center text-center">
+                    <img src="assets/icone-aplicativo.png" alt="Apps" class="w-16 h-16 mb-6">
+                    <h3 class="font-black text-lg mb-3 text-gray-950 dark:text-white uppercase tracking-tight">Aplicativos</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-xs leading-relaxed font-medium">Desenvolvimento mobile moderno para Android e iOS.</p>
+                </div>
+                <div class="p-8 bg-gray-50 dark:bg-zinc-900 rounded-3xl border border-gray-100 dark:border-zinc-800 shadow-sm flex flex-col items-center text-center">
+                    <img src="assets/icone-sites.png" alt="Sites" class="w-16 h-16 mb-6">
+                    <h3 class="font-black text-lg mb-3 text-gray-950 dark:text-white uppercase tracking-tight">Sites</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-xs leading-relaxed font-medium">Páginas institucionais focadas em conversão e design.</p>
+                </div>
+                <div class="p-8 bg-gray-50 dark:bg-zinc-900 rounded-3xl border border-gray-100 dark:border-zinc-800 shadow-sm flex flex-col items-center text-center">
+                    <img src="assets/icone-sistemas.png" alt="Sistemas" class="w-16 h-16 mb-6">
+                    <h3 class="font-black text-lg mb-3 text-gray-950 dark:text-white uppercase tracking-tight">Sistemas Web</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-xs leading-relaxed font-medium">Automação de processos para a gestão do seu negócio.</p>
+                </div>
+                <div class="p-8 bg-gray-50 dark:bg-zinc-900 rounded-3xl border border-gray-100 dark:border-zinc-800 shadow-sm flex flex-col items-center text-center">
+                    <img src="assets/icone-consultoria.png" alt="Consultoria" class="w-16 h-16 mb-6">
+                    <h3 class="font-black text-lg mb-3 text-gray-950 dark:text-white uppercase tracking-tight">Consultoria</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-xs leading-relaxed font-medium">Análise técnica para impulsionar seus resultados.</p>
+                </div>
+            </div>
+
+            <div class="pt-4">
+                <a href="#contato" class="inline-block bg-[#FF7A00] text-white px-10 py-4 rounded-xl font-black uppercase tracking-widest text-xs hover:bg-orange-600 transition duration-300 shadow-lg">
+                    Saiba Mais
+                </a>
+            </div>
+        </section>
+
+        <section id="o-que-somos" class="py-20 px-6 bg-gray-50 dark:bg-zinc-900/50 border-t border-gray-200 dark:border-zinc-800">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2 space-y-6 text-center md:text-left">
+                    <p class="text-[#FF7A00] font-black text-[10px] tracking-[0.3em] uppercase">O que somos</p>
+                    <h2 class="text-3xl md:text-4xl font-black text-gray-950 dark:text-white tracking-tighter uppercase leading-tight">EMPRESA JÚNIOR DE TECNOLOGIA</h2>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed font-medium">
+                        Uma empresa júnior é uma organização sem fins lucrativos, constituída e gerida exclusivamente por estudantes universitários. Nosso objetivo principal é aplicar os conhecimentos teóricos adquiridos em sala de aula na prática do mercado de trabalho, desenvolvendo soluções de alta qualidade com custos acessíveis para nossos clientes.
+                    </p>
+                </div>
+                <div class="w-full md:w-1/2 flex justify-center">
+                    <img src="assets/foto-bandeira.png" alt="Equipe EngNet com Bandeira" class="w-80 h-auto rounded-[30px] shadow-xl">
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre-nos" class="py-20 px-6 bg-white dark:bg-zinc-950">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row-reverse items-center gap-12">
+                <div class="w-full md:w-1/2 space-y-6 text-center md:text-left">
+                    <p class="text-[#FF7A00] font-black text-[10px] tracking-[0.3em] uppercase">Quem Somos</p>
+                    <h2 class="text-3xl md:text-4xl font-black text-gray-950 dark:text-white tracking-tighter uppercase leading-tight">ENGNET CONSULTORIA</h2>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed font-medium">
+                        Somos a empresa júnior dos cursos de Engenharia de Redes de Comunicação, Engenharia de Computação, Engenharia de Software, Engenharia Eletrônica, Engenharia Elétrica, Engenharia de Controle e Automação e Ciência da Computação da Universidade de Brasília (UnB). Formamos profissionais completos e prontos para o mercado através da vivência empresarial e entrega de projetos inovadores.
+                    </p>
+                </div>
+                <div class="w-full md:w-1/2 flex justify-center">
+                    <img src="assets/foto-aluno-roxa.png" alt="Membro com camisa roxa" class="w-80 h-auto rounded-[30px] shadow-xl">
+                </div>
+            </div>
+        </section>
+
+        <section id="mvv" class="bg-gray-50 dark:bg-zinc-900/50 py-24 px-6 border-y border-gray-200 dark:border-zinc-800">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white dark:bg-zinc-900 p-10 rounded-3xl shadow-sm border border-gray-100 dark:border-zinc-800 flex flex-col items-center text-center space-y-4">
+                        <img src="assets/simbolo-laranja.png" alt="Símbolo" class="w-8 h-8">
+                        <div class="text-xs font-black text-[#7B2CBF] dark:text-purple-400 uppercase tracking-[0.2em]">Missão</div>
+                        <p class="text-gray-600 dark:text-gray-400 text-xs leading-relaxed font-medium">Fomentar o empreendedorismo universitário formando lideranças e trazendo vivência empresarial.</p>
+                    </div>
+                    <div class="bg-white dark:bg-zinc-900 p-10 rounded-3xl shadow-sm border border-gray-100 dark:border-zinc-800 flex flex-col items-center text-center space-y-4">
+                        <img src="assets/simbolo-laranja.png" alt="Símbolo" class="w-8 h-8">
+                        <div class="text-xs font-black text-[#7B2CBF] dark:text-purple-400 uppercase tracking-[0.2em]">Visão</div>
+                        <p class="text-gray-600 dark:text-gray-400 text-xs leading-relaxed font-medium">Se consolidar como empresa protagonista e referência em qualidade de produtos de tecnologia.</p>
+                    </div>
+                    <div class="bg-white dark:bg-zinc-900 p-10 rounded-3xl shadow-sm border border-gray-100 dark:border-zinc-800 flex flex-col items-center text-center space-y-4">
+                        <img src="assets/simbolo-laranja.png" alt="Símbolo" class="w-8 h-8">
+                        <div class="text-xs font-black text-[#7B2CBF] dark:text-purple-400 uppercase tracking-[0.2em]">Valores</div>
+                        <p class="text-gray-600 dark:text-gray-400 text-xs leading-relaxed font-medium">Colaboração, Aprendizado Constante, Comprometimento, Confiar e Sempre Laranja.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cases" class="bg-[#111111] py-24 px-6 text-center">
+            <div class="max-w-6xl mx-auto space-y-16">
+                <div class="space-y-3">
+                    <p class="text-[#FF7A00] font-black text-[10px] tracking-[0.4em] uppercase">Nossos Cases</p>
+                    <h2 class="text-3xl md:text-4xl font-black text-white tracking-tighter uppercase">Conheça quem já passou por aqui</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                    <div class="bg-white dark:bg-zinc-900 p-8 rounded-[40px] flex flex-col justify-between space-y-6 shadow-2xl min-h-[380px]">
+                        <div class="space-y-6">
+                            <div class="h-20 flex items-center justify-start">
+                                <img src="assets/logo-corujinha.png" alt="Corujinha" class="max-h-full w-auto">
+                            </div>
+                            <div class="space-y-2">
+                                <p class="text-gray-400 dark:text-gray-500 text-[9px] font-black tracking-[0.3em] uppercase">Educação</p>
+                                <h4 class="font-black text-black dark:text-white text-lg tracking-tight uppercase">PLATAFORMA WEB: VIANA COSTA</h4>
+                                <p class="text-gray-500 dark:text-gray-400 text-xs leading-relaxed font-medium">Desenvolvimento de um sistema web completo e dinâmico voltado para gestão e ambiente educacional personalizado.</p>
+                            </div>
+                        </div>
+                        <a href="#contato" class="inline-block bg-[#7B2CBF] text-white text-center py-2.5 rounded-full font-black uppercase tracking-wider text-[9px] hover:bg-purple-800 transition duration-300 w-32">
+                            SAIBA MAIS
+                        </a>
+                    </div>
+
+                    <div class="bg-white dark:bg-zinc-900 p-8 rounded-[40px] flex flex-col justify-between space-y-6 shadow-2xl min-h-[380px]">
+                        <div class="space-y-6">
+                            <div class="h-20 flex items-center justify-start">
+                                <img src="assets/logo-emdia.png" alt="EMDiA" class="max-h-full w-auto">
+                            </div>
+                            <div class="space-y-2">
+                                <p class="text-gray-400 dark:text-gray-500 text-[9px] font-black tracking-[0.3em] uppercase">Alimentação</p>
+                                <h4 class="font-black text-black dark:text-white text-lg tracking-tight uppercase">APP: EMDIA</h4>
+                                <p class="text-gray-500 dark:text-gray-400 text-xs leading-relaxed font-medium">Aplicativo mobile moderno estruturado de ponta a ponta para otimizar os pedidos e a logística de entrega do setor de alimentação.</p>
+                            </div>
+                        </div>
+                        <a href="#contato" class="inline-block bg-[#7B2CBF] text-white text-center py-2.5 rounded-full font-black uppercase tracking-wider text-[9px] hover:bg-purple-800 transition duration-300 w-32">
+                            SAIBA MAIS
+                        </a>
+                    </div>
+
+                    <div class="bg-white dark:bg-zinc-900 p-8 rounded-[40px] flex flex-col justify-between space-y-6 shadow-2xl min-h-[380px]">
+                        <div class="space-y-6">
+                            <div class="h-20 flex items-center justify-start">
+                                <img src="assets/logo-concentro.png" alt="Concentro" class="max-h-full w-auto">
+                            </div>
+                            <div class="space-y-2">
+                                <p class="text-gray-400 dark:text-gray-500 text-[9px] font-black tracking-[0.3em] uppercase">Federação</p>
+                                <h4 class="font-black text-black dark:text-white text-lg tracking-tight uppercase">SITE INSTITUCIONAL: CONCENTRO</h4>
+                                <p class="text-gray-500 dark:text-gray-400 text-xs leading-relaxed font-medium">Criação de um portal web de alto impacto visual e de navegação para a federação de empresas juniores do Distrito Federal.</p>
+                            </div>
+                        </div>
+                        <a href="#contato" class="inline-block bg-[#7B2CBF] text-white text-center py-2.5 rounded-full font-black uppercase tracking-wider text-[9px] hover:bg-purple-800 transition duration-300 w-32">
+                            SAIBA MAIS
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="bg-black py-24 px-6">
+            <div class="max-w-5xl mx-auto bg-white dark:bg-zinc-900 rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row text-left">
+                
+                <div class="w-full md:w-1/2 p-8 md:p-12 space-y-8 bg-white dark:bg-zinc-900 flex flex-col justify-center">
+                    <div class="space-y-3">
+                        <h3 class="text-xl font-black text-gray-950 dark:text-white tracking-tight uppercase">ENVIE UMA MENSAGEM!</h3>
+                        <p class="text-xs font-semibold text-gray-600 dark:text-gray-400 leading-relaxed uppercase">
+                            Converse diretamente com um dos nossos consultores e veja como pode ser simples, rápido e barato resolver o seu problem. Estamos prontos para te ajudar!
+                        </p>
+                    </div>
+                    
+                    <div class="space-y-6 text-xs font-bold text-gray-950 dark:text-white uppercase tracking-wide">
+                        <a href="https://wa.me/556192137397" target="_blank" class="flex items-center gap-4 group">
+                            <img src="assets/icone-whatsapp.png" alt="WhatsApp" class="w-8 h-8 flex-shrink-0 group-hover:scale-110 transition">
+                            <span>(61) 9213-7397</span>
+                        </a>
+                        
+                        <a href="mailto:contato@engnetconsultoria.com.br" class="flex items-center gap-4 group">
+                            <img src="assets/icone-email.png" alt="E-mail" class="w-8 h-8 flex-shrink-0 group-hover:scale-110 transition">
+                            <span class="break-all">contato@engnetconsultoria.com.br</span>
+                        </a>
+                        
+                        <a href="https://maps.google.com/?q=Faculdade+de+Tecnologia+UnB" target="_blank" class="flex items-start gap-4 group">
+                            <img src="assets/icone-maps.png" alt="Localização" class="w-8 h-8 flex-shrink-0 group-hover:scale-110 transition mt-0.5">
+                            <span class="leading-relaxed">Campus Universitário Darcy Ribeiro - Faculdade de Tecnologia - SG 11 - AT 4/7 - Asa Norte</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="w-full md:w-1/2 p-8 md:p-12 bg-[#FF7A00] flex flex-col justify-center">
+                    <form class="space-y-4">
+                        <div>
+                            <input type="text" placeholder="NOME*" class="w-full p-4 rounded-xl text-xs font-bold bg-white text-gray-900 placeholder-gray-400 focus:outline-none uppercase tracking-wider">
+                        </div>
+                        <div>
+                            <input type="email" placeholder="E-MAIL*" class="w-full p-4 rounded-xl text-xs font-bold bg-white text-gray-900 placeholder-gray-400 focus:outline-none uppercase tracking-wider">
+                        </div>
+                        <div>
+                            <input type="tel" placeholder="TELEFONE*" class="w-full p-4 rounded-xl text-xs font-bold bg-white text-gray-900 placeholder-gray-400 focus:outline-none uppercase tracking-wider">
+                        </div>
+                        <div>
+                            <textarea placeholder="ASSUNTO*" rows="3" class="w-full p-4 rounded-xl text-xs font-bold bg-white text-gray-900 placeholder-gray-400 focus:outline-none uppercase tracking-wider resize-none"></textarea>
+                        </div>
+                        <div class="pt-2">
+                            <button type="submit" class="bg-[#7B2CBF] text-white px-8 py-3 rounded-full text-xs font-black uppercase tracking-widest hover:bg-purple-800 transition duration-300 shadow-md">
+                                ENVIAR
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black text-gray-600 py-12 px-6 text-center border-t border-gray-900">
+        <div class="max-w-6xl mx-auto space-y-4">
+            <div class="text-xl font-black text-gray-300 tracking-tighter uppercase">EngNet</div>
+            <p class="text-[10px] font-bold uppercase tracking-[0.2em] opacity-50">© 2026 Todos os direitos reservados</p>
+            <p class="text-[10px] font-bold uppercase tracking-[0.1em] text-gray-400 pt-4">Desenvolvido por Beatriz — Desafio FrontEnd Trainee</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
